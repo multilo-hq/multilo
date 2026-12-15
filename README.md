@@ -26,7 +26,7 @@ Multilo updates itself. You can choose the **Stable** or **Beta** release channe
 ## Plugins, skills and extensions
 
 - **Plugins** bundle skills, commands, agents, hooks and MCP servers. Multilo's official marketplace is [multilo-hq/plugins](https://github.com/multilo-hq/plugins); see [Plugins](https://docs.multilo.com/extensions/plugins).
-- **Skills** teach the agents a way of working. See [Skills](https://docs.multilo.com/skills/overview).
+- **Skills** teach the agents a way of working. The skills built into Multilo are published in [multilo-hq/skills](https://github.com/multilo-hq/skills); see [Skills](https://docs.multilo.com/skills/overview).
 - **Extensions** add editors, views and commands through the `multilo` API. The type definitions are in [multilo-hq/extension-api](https://github.com/multilo-hq/extension-api); see [Building an extension](https://docs.multilo.com/extensions/building).
 
 ## Reporting bugs
