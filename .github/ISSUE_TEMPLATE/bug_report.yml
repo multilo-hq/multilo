@@ -1,0 +1,72 @@
+name: Bug report
+description: Something in Multilo doesn't work as it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a problem. Issues are public, so please leave out unpublished work, personal data and account details.
+        For account or billing problems, contact [support](https://support.multilo.com/) instead. For a security vulnerability, see [SECURITY.md](https://github.com/multilo-hq/multilo/blob/main/SECURITY.md).
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you start
+      options:
+        - label: I searched the existing issues and this hasn't been reported.
+          required: true
+        - label: I'm on the latest version of Multilo (Settings → About).
+          required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What went wrong, and what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open …
+        2. Click …
+        3. See …
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Multilo version
+      description: Settings → About
+      placeholder: "2.0.199"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - macOS (Apple Silicon)
+        - macOS (Intel)
+        - Windows (x64)
+        - Windows (ARM64)
+    validations:
+      required: true
+  - type: input
+    id: os-version
+    attributes:
+      label: Operating system version
+      placeholder: "macOS 15.2, Windows 11 24H2 …"
+  - type: dropdown
+    id: channel
+    attributes:
+      label: Release channel
+      options:
+        - Stable
+        - Beta
+        - I don't know
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or error messages
+      description: Paste any error text, or drag in a screenshot. Crop out anything private.

@@ -1,0 +1,16 @@
+name: Lock closed issues
+on:
+  schedule:
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+permissions:
+  issues: write
+jobs:
+  lock:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: dessant/lock-threads@v5
+        with:
+          issue-inactive-days: "30"
+          process-only: "issues"
+          issue-comment: "This issue has been closed for 30 days, so it's locked. If you're still seeing the problem, please open a new issue."

@@ -1,0 +1,38 @@
+name: AI answer or agent problem
+description: An agent or the chat gave a wrong, unsafe or unhelpful result.
+labels: ["ai-behavior"]
+body:
+  - type: markdown
+    attributes:
+      value: Issues are public. Describe the problem without pasting unpublished work, personal data or private sources.
+  - type: input
+    id: model
+    attributes:
+      label: Model
+      description: The model shown in the chat's model menu.
+      placeholder: "Auto, Claude Sonnet 5.5 …"
+    validations:
+      required: true
+  - type: textarea
+    id: asked
+    attributes:
+      label: What did you ask?
+      description: The request, shortened or reworded if it's private.
+    validations:
+      required: true
+  - type: textarea
+    id: got
+    attributes:
+      label: What went wrong?
+      description: For example a made-up citation, an edit you didn't ask for, or an agent that stopped.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+  - type: input
+    id: version
+    attributes:
+      label: Multilo version
+      description: Settings → About
