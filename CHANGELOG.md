@@ -161,7 +161,7 @@ When a task needs a tool you haven't connected, such as your calendar or a resea
 
 ### Also in this update
 
-- **Fewer built-in skills to choose from:** the agent sees 16 core skills instead of 33, with specialist skills available when you turn them on. The Office skills are now named `docx`, `xlsx` and `pptx`, so they aren't confused with Google Docs, Sheets or Slides.
+- **Fewer built-in skills to choose from:** the agent sees 15 core skills instead of 33, with specialist skills available when you turn them on. The Office skills are now named `docx`, `xlsx` and `pptx`, so they aren't confused with Google Docs, Sheets or Slides.
 - **Steps only you can do,** such as signing in to your own account, are explained once with exact steps instead of being tried again and again.
 - **Autopilot** no longer blocks Multilo's own built-in skill scripts.
 - **A background subagent finishing** no longer shows up as if you had typed a message.
@@ -174,7 +174,7 @@ When a task needs a tool you haven't connected, such as your calendar or a resea
 
 ### Word files as real pages
 
-The Word preview now lays a document out as pages, the way Word does: page breaks, page numbers and footnotes in the right places, tables that split across pages, and multi-column layouts. Charts, SmartArt diagrams, shapes and text boxes now show too, instead of being left out.
+The Word preview now lays a document out as pages, with page breaks, page numbers and footnotes in the right places, tables that split across pages, and multi-column layouts. Charts, SmartArt diagrams, shapes and text boxes now show too, instead of being left out.
 
 ### Spreadsheets as real grids
 
@@ -397,9 +397,11 @@ Cmd/Ctrl + `=` and Cmd/Ctrl + `−` now zoom the whole window, and Cmd/Ctrl + `0
 
 [Read on multilo.com](https://www.multilo.com/changelog/model-costs-window-zoom)
 
-## 2.0.186 (2026-11-27)
+## 2026-11-27
 
 **Repeat a prompt with /loop**
+
+Available from Multilo 2.0.186.
 
 ### Keep checking until it's done
 
@@ -414,14 +416,14 @@ When the task is done, the agent stops the loop itself.
 ### A quiet chat while it waits
 
 - The strip above the message box shows "/loop waiting · next check at …" and why the agent chose that time.
-- Checks that find nothing new fold into one line, such as "· 3 no-op ticks since 4:35 PM", instead of filling the chat.
+- Checks that find nothing new fold into one line that counts them, instead of filling the chat.
 - To stop a loop that's waiting, press **Esc** in the empty message box, or ask the agent to stop it.
 
 ### Loops of an hour or more
 
 For an interval of an hour or more, or words like "every morning", the agent asks whether to set it up as a **Scheduled task** instead. A scheduled task keeps running with no end date and starts each run in a new chat. A loop in a chat runs while Multilo is open, for up to 30 days.
 
-### Also in this update
+### Also new
 
 - **Scheduled tasks in a chat** now last 30 days instead of 7, and come back with their chat when you reopen Multilo, skipping the runs they missed.
 - **Hooks:** UserPromptSubmit hooks also run for loop checks and scheduled prompts, and get a `source` field that says where the prompt came from.
@@ -456,7 +458,7 @@ Background tasks in a chat are grouped into **Running** and **Finished**, with *
 
 ### Also in this update
 
-- **Office previews are simpler:** the Word preview's **Edit as Markdown** button and the slide viewer's **Edit as Slides** button are gone, because the copies they made lost too much. Use **Open with default app** to edit the original, or ask the agent to change it.
+- **Office previews are simpler:** the Word preview's **Edit as Markdown** button and the slide viewer's **Edit as Slides** button are gone, because the copies they made didn't keep all of the original's formatting. Use **Open with default app** to edit the original, or ask the agent to change it.
 - **The Slides pack** no longer has an Import from PowerPoint command, for the same reason.
 
 [Read on multilo.com](https://www.multilo.com/changelog/slash-blocks-account-settings)
@@ -467,7 +469,7 @@ Background tasks in a chat are grouped into **Running** and **Finished**, with *
 
 ### Question cards, rebuilt
 
-When the agent stops to ask you something, the card now works the way it does in other AI coding apps:
+When the agent stops to ask you something, the question card has been rebuilt:
 
 - **The recommended answer is already picked,** and **Next** or **Submit** is always there. Press Cmd/Ctrl+Enter from anywhere in the card to send it.
 - **Tabs** at the top show each question as answered, skipped or open, and **Review your answers** shows everything before you send it.
@@ -489,14 +491,17 @@ In **Settings → General → Startup and background**:
 
 ### Also in this update
 
+- [**Sidebar on either side**](https://www.multilo.com/changelog/sidebar-left-or-right): put the sidebar on the left or the right of the window.
 - **Your mode is remembered:** the mode you pick, such as Autopilot, is what new chats start in. Open chats keep their own.
 - **Office files open as read-only previews:** Excel sheets show their formatted values, Word documents can be opened as Markdown with **Edit as Markdown**, and **Open with default app** opens the file in Office.
 
 [Read on multilo.com](https://www.multilo.com/changelog/question-cards-open-at-login)
 
-## 2.0.182 (2026-11-24)
+## 2026-11-24
 
 **Put the sidebar on the left or the right**
+
+Available from Multilo 2.0.182.
 
 ### Sidebar on either side
 
@@ -507,9 +512,9 @@ The sidebar (Files, Agents, Scheduled, More and your chats) can now sit on the l
 - **View menu:** **View › Move Sidebar Right** (or **Left**).
 - **Command palette:** run **Toggle Sidebar Position**.
 
-New installs start with the sidebar on the left, like most apps. If you already use Multilo, nothing moves until you change it.
+New installs start with the sidebar on the left. If you already use Multilo, nothing moves until you change it.
 
-### Also in this update
+### Also new
 
 - **Everything follows the side you pick:** the back and forward arrows and the sidebar button sit above the sidebar, the close arrows on its panes point toward it, and its menus open on the inside.
 - **Clearer screen-reader labels:** the sidebar's sections and close buttons no longer name a fixed side.
@@ -542,7 +547,7 @@ An update download that's interrupted now picks up where it stopped, instead of 
 ### Also in this update
 
 - **The AI's edits to an open document** change only the parts it rewrote, so your cursor, review marks and undo history stay as they were.
-- **Steadier when memory runs low:** the library search model no longer moves into the main window when it restarts.
+- **Steadier when memory runs low:** when library search restarts, it keeps running apart from the rest of the app.
 - **Security hardening:** stronger checks on update files, extension packs, downloaded tools, web addresses and local pages the agent opens.
 
 [Read on multilo.com](https://www.multilo.com/changelog/research-talk-slides-resumable-updates)
@@ -646,7 +651,7 @@ Type `$…$` for an equation inside a sentence, or `$$…$$` for one on its own 
 
 ### Undo or keep each AI change
 
-When the AI changes a Markdown page, each change now has two clear buttons, **Undo** and **Keep**, in the page and in the Edit panel, and a bar at the top of the page offers **Undo all** and **Keep all**. Before, a green Accept sat next to a faint "Dismiss" that didn't look like a choice.
+When the AI changes a Markdown page, each change now has two clear buttons, **Undo** and **Keep**, in the page and in the Edit panel, and a bar at the top of the page offers **Undo all** and **Keep all**. Both choices are equally easy to see.
 
 ### Import whole folders
 
@@ -654,7 +659,7 @@ The **Import** button now brings in a whole folder, subfolders included, as well
 
 ### Browser tabs that give memory back
 
-When your computer runs short of memory, pages in the in-app browser that you aren't looking at let go of it, as Chrome does with background tabs. The tab stays, and the page comes back with its history when you open it again.
+When your computer runs short of memory, pages in the in-app browser that you aren't looking at let go of it. The tab stays, and the page comes back with its history when you open it again.
 
 ### Also in this update
 
@@ -713,11 +718,11 @@ The model menu is now a short list: Auto, then the newest model of each family, 
 
 [Read on multilo.com](https://www.multilo.com/changelog/worktree-chats-scheduled-tasks)
 
-## 2.0.176 (2026-11-15)
+## 2026-11-15
 
 **Import whole folders into a project**
 
-Out now in Multilo 2.0.176.
+Available from Multilo 2.0.176.
 
 ### One Import button for files and folders
 
@@ -807,7 +812,7 @@ The application menu, the Dock menu and Windows jump list, right-click menus and
 - **A chat with thousands of steps keeps saving.**
 - **An agent never damages a file saved in an older text encoding**: it refuses to edit it instead.
 - **A reply that drops mid-stream is sent again**, up to three times.
-- **Settings → own API keys lists your keys again.**
+- **Your API keys** in Settings lists your saved keys again.
 - **Retry, Try again and Resend** show an error when they can't send, instead of failing silently.
 - **Quitting waits for the chat it is already saving**, so a slow PC no longer loses the last message.
 
@@ -891,7 +896,7 @@ The Web switch in the chat box is gone. When a chat needs the internet, Multilo 
 
 ### Spreadsheets in their own format
 
-`.xls` and `.ods` files open in the spreadsheet viewer and save back in the same format, as Excel and LibreOffice do.
+`.xls` and `.ods` files open in the spreadsheet viewer and save back in their own format.
 
 ### Also in this update
 
@@ -1024,7 +1029,7 @@ Your library can now be as big as your research, and Multilo asks you fewer thin
 
 ### No more 200-paper limit
 
-- Libraries of thousands of papers are indexed and searched. We tested with 10,000.
+- Libraries of 10,000 papers and more are indexed and searched.
 - Each PDF is indexed up to 100 pages and 500,000 characters by default, and PDFs up to 500 MB are read. Change the limits in Settings → Library → PDF indexing limits.
 - Indexing runs in the background at low priority, so the window stays responsive while a big library is read.
 
@@ -1073,7 +1078,7 @@ Switching projects now puts away the tabs you had open and brings back the ones 
 
 ### A file explorer that works from the keyboard
 
-The file explorer now has the arrow keys, Shift-select, Home and End, and type-to-jump you know from other editors. **Ctrl+Z** (⌘Z) undoes a move, rename or delete, and dragging a file into another folder asks before it moves.
+The file explorer now has the arrow keys, Shift-select, Home and End, and type-to-jump: type a name to go to that file. **Ctrl+Z** (⌘Z) undoes a move, rename or delete, and dragging a file into another folder asks before it moves.
 
 ### Also in this update
 
@@ -1186,7 +1191,7 @@ If Multilo closes in the middle of a run, the chat now says **This run was inter
 - **Try again** now keeps what a failed turn had already done, instead of starting over.
 - It appears after a network failure too, even on your very first message.
 - **Copy request ID** gives support something to look up.
-- A request the AI provider rejects is no longer sent ten more times. You see the reason instead.
+- When the AI provider rejects a request, you see the reason straight away.
 
 ### When a model flags a message
 
@@ -1207,7 +1212,7 @@ Your sign-in is now tied to your device, with its key kept in your system's keyc
 
 - A file whose text can't be read no longer stops you sending the message.
 - A setting you change mid-chat, such as turning on Web, applies to the next message.
-- Failed steps are shown plainly, instead of being hidden as "self-corrected".
+- Failed steps are shown plainly in the chat.
 - The assistant says what it's doing between steps.
 - Python setup now asks inside the chat instead of in a separate window.
 - On Apple Silicon Macs, Word conversions run natively, so macOS no longer warns about Intel software.
@@ -1375,7 +1380,7 @@ Projects you open from elsewhere start in **Restricted Mode**: the terminal, ver
 
 - The sign-in paste box now takes a **short-lived one-time code** instead of a long-lived connection key.
 - The app no longer accepts sign-in from old-style links, closing a way someone could sign you into their account without you noticing.
-- A slow sign-in no longer quietly falls back to a less secure method.
+- Sign-in always uses the secure method, even when it's slow.
 
 ### Smaller hardening
 
@@ -1632,7 +1637,7 @@ Letting an assistant edit your thesis is only comfortable if you can undo it. No
 
 **Create PowerPoint, Excel and PDF files from chat**
 
-Multilo can now **make and change real Office and PDF files** for you. Ask in the chat and the result is an actual `.pptx`, `.xlsx`, `.docx` or `.pdf` file in your project, not text pasted into a box or a text file renamed to look like one.
+Multilo can now **make and change real Office and PDF files** for you. Ask in the chat and the result is an actual `.pptx`, `.xlsx`, `.docx` or `.pdf` file in your project, ready to open in Office or any PDF reader.
 
 ### What you can ask for
 
@@ -1817,7 +1822,7 @@ Multilo now has a **Mind Map** extension — a one-click install from the market
 
 - **A real interactive graph** — pan, zoom, and click nodes to explore. Not a static image — a live map you can move through.
 - **AI-built structure** — the extension reads the actual content of your sources and lays out concepts, methods, and findings with meaningful connections, not a generic template.
-- **Grounded in your sources** — the map is built from what's actually in your papers, so it reflects your library, not a hallucinated summary.
+- **Grounded in your sources** — the map is built from what's actually in your papers, so it reflects what your library says.
 - **Runs inside Multilo** — the map opens in its own in-app tab alongside your documents and chat. No export to another tool, no upload.
 
 ### How it works
@@ -1841,7 +1846,7 @@ Open Multilo, head to the extensions marketplace, and install **Mind Map** — t
 
 **Video Overviews: narrated videos of your papers**
 
-Multilo can now turn your project sources — research papers, PDFs, Word documents, notes, slides — into a **fully narrated, animated video overview**. No external service, no upload, no per-minute fee. Pick a format and a voice, and the agent reads your sources, drafts a script, narrates it on-device, and assembles a 1920×1080 video that opens in an in-app tab.
+Multilo can now turn your project sources — research papers, PDFs, Word documents, notes, slides — into a **fully narrated, animated video overview**. Narration and rendering run on your computer. Pick a format and a voice, and the agent reads your sources, drafts a script, narrates it on-device, and assembles a 1920×1080 video that opens in an in-app tab.
 
 ### Three formats
 
@@ -1849,9 +1854,9 @@ Multilo can now turn your project sources — research papers, PDFs, Word docume
 - **Explainer** — clean, structured deck that connects the ideas across multiple sources. Good default for a paper walkthrough or a literature-review summary.
 - **Brief** — a punchy, fast overview. A 60–90 second "what's in this paper" for a group chat, a lab channel, or a supervisor preview.
 
-### What it ships
+### What's new
 
-- **Source-driven script** — the agent reads every selected source, extracts the actual claims and figures, and writes a scene-by-scene script grounded in your library. No fabricated content and no invented claims about your paper.
+- **Source-driven script** — the agent reads every selected source, extracts the actual claims and figures, and writes a scene-by-scene script based on what your sources say.
 - **Figure intelligence** — native chart re-rendering, panel-by-panel reveals on multi-panel figures, and draw-on animations for vector diagrams. Your real figures become real animated visuals, not screenshots.
 - **On-device narration** — pick from seven curated voices (Warm, Bella, Nicole, Michael, Puck, Emma, George — US and UK, female and male). Powered by Kokoro running locally on your machine; no audio leaves the device.
 - **Arrow callouts and overlays** — the script writer plans where to point your attention frame by frame; the renderer draws arrows and highlights at the right beats.
@@ -1880,7 +1885,7 @@ Drop in your own focus and the script writer follows it.
 
 ### Why it matters
 
-A narrated video overview is the *highest-bandwidth* way to share what your paper is actually about. Reviewers, supervisors, and lab-mates don't always have 25 minutes for a full read — but they have two for a Cinematic teaser. Until now, making one meant Premiere, a voice actor, and a couple of evenings. Multilo cuts that to a single dialog, a couple of minutes of local render time, and a video that's actually grounded in your sources instead of hand-waved.
+A narrated video is a quick way to share what your paper is about. Reviewers, supervisors and lab-mates don't always have 25 minutes for a full read, but they have two for a Cinematic teaser. In Multilo it takes one dialog and a few minutes of rendering on your computer, and the video is based on your own sources.
 
 ### Use it for
 
@@ -1902,7 +1907,7 @@ Open Multilo, pick a project with at least one paper or PDF, and choose **Video 
 
 Multilo's chat used to see your whole open document and your active library. Now you can scope a chat to **any folder, any file, or any collection of files** in the project — your library, your `results/` folder, your `notes.md`, a single PDF — and the AI only answers from what's inside that scope. Same chat surface, much sharper grounding.
 
-### What it ships
+### What's new
 
 - **Talk to your library** — open a chat scoped to your project library and ask "what does my library say about X?" The answer cites only your indexed references, never the open web.
 - **Talk to a folder** — right-click any folder in the Explorer pane (your `results/`, `data/`, `chapters/`, anywhere) and start a scoped chat. The AI sees every file inside it, recursively.
@@ -1919,7 +1924,7 @@ Multilo's chat used to see your whole open document and your active library. Now
 
 ### Why it matters
 
-Unscoped chat tools sometimes invent. A general-purpose chatbot has nothing to ground a claim against, so it fills gaps with plausible-sounding training data. Multilo's folder-scoped chat trades that breadth for **honesty**: the AI can only quote what you've actually put in front of it. If your library doesn't cover the question, the chat says so and stops — instead of fabricating a citation that doesn't exist.
+A scoped chat answers from the files you chose and quotes the passages it used, so you can check every answer against its source. If the files in scope don't cover the question, the chat says so.
 
 ### Use it for
 
@@ -1941,7 +1946,7 @@ Open any project, right-click a folder in the Explorer pane, and pick **Talk to 
 
 When Multilo's inline AI suggests text that makes a factual claim, it now backs the claim with **as many library sources as the evidence supports** — not just the single strongest match. Each citation is visible right inside the suggestion preview, and you can hover or click any one to see the source passage before you decide whether to accept the edit.
 
-### What it ships
+### What's new
 
 - **Multi-source citations per suggestion** — when two, three, or four library passages all back the same claim, the suggestion threads them all in. The bibliography agent collapses them to the right citation style on save.
 - **Inline preview, no detour** — every cited source is readable in place from the suggestion popover. No flipping back to the library, no second window. Read the actual quoted passage, decide, accept.
@@ -1958,7 +1963,7 @@ When Multilo's inline AI suggests text that makes a factual claim, it now backs 
 
 ### Why it matters
 
-Reviewers care about citation density and provenance, not single best-source convenience. A claim with three independent corroborating sources is *stronger* than the same claim with one. Letting the suggestion engine surface every source it considered — and letting you vet each one before the edit lands — turns inline AI from a fast-but-shallow autocomplete into a reviewable evidence trail.
+Reviewers care about citation density and provenance, not single best-source convenience. A claim with three independent corroborating sources is *stronger* than the same claim with one. The suggestion shows every source it considered and lets you check each one before the edit lands, so each suggestion comes with an evidence trail you can review.
 
 ### Try it
 
@@ -1972,7 +1977,7 @@ Open any project with a populated library, start writing in a `.docx` or `.md` d
 
 The Full Draft Writer is Multilo's first end-to-end autonomous document agent. You give it a topic and a target length; it researches your library and the open web, plans an outline, drafts the body section by section, and inserts citations as it goes. The result lands directly in your editor — already structured, already cited, ready to revise.
 
-### What it ships
+### What's new
 
 - **Universal across document types** — research papers, essays, lab reports, literature reviews, long-form articles. Pick the kind from the kickoff dialog; the agent picks the right structure.
 - **Real research pass, not template fill-in** — it queries your project library first, then web search, scoring sources for fit before quoting them.
@@ -1988,7 +1993,7 @@ The Full Draft Writer is Multilo's first end-to-end autonomous document agent. Y
 
 ### Why it matters
 
-Autonomous writers usually trade rigor for speed — they generate plausible-sounding paragraphs with fabricated sources. Full Draft Writer is wired into Multilo's existing citation and library infrastructure, so every reference is verifiable, every claim is anchored, and nothing is invented. You get the speed of an agent and the rigor of writing it by hand.
+Full Draft Writer uses Multilo's citation tools and your project library, so each reference in the draft points to a real source you can open and check. You get a structured, cited first draft quickly, ready for you to revise.
 
 ### Get started
 
@@ -2002,7 +2007,7 @@ Open the desktop app, pick a project, and click **Full Draft Writer** in the com
 
 Multilo now opens Microsoft Word (.docx) files directly. The original document loads into our AI-native markdown editor, where every agent — Claim Check, citation cleanup, bibliography, language polish, structure repair — works the same way it does on a fresh draft. When you're done, save back to .docx with formatting intact.
 
-### What it ships
+### What's new
 
 - **Open any .docx as a first-class document** — coursework, thesis chapters, supervisor returns, journal templates, conference submissions. Multilo parses the structure (headings, lists, quotes, tables, footnotes, in-text citations) and renders it as clean markdown you can actually reason about.
 - **Every agent works on your real document** — Claim Check verifies your citations, the bibliography agent reformats references to APA/IEEE/Harvard/MLA/Chicago, the language polish agent rewrites in your voice, the structure agent rebalances sections. They all read and edit the same markdown view.
@@ -2011,13 +2016,13 @@ Multilo now opens Microsoft Word (.docx) files directly. The original document l
 
 ### How it works
 
-1. **Open** — drag a .docx onto the Explorer pane or use File → Open. Multilo parses the OOXML structure and renders it into the markdown editor.
+1. **Open** — drag a .docx onto the Explorer pane or use File → Open. Multilo reads its headings, lists, tables, footnotes and citations and shows them in the markdown editor.
 2. **Edit with AI** — pick any agent from the Library. It reads the open file as context, runs against the markdown, and shows its proposed edits inline. Accept or steer as you would on a fresh draft.
 3. **Save** — Ctrl/Cmd-S writes the changes back to the original .docx. Headings, footnotes, tables, citations, and inline formatting are preserved.
 
 ### Why it matters
 
-Word documents are the de facto format in academic writing, but every other AI tool treats .docx as opaque — they ask you to copy paragraphs into a chat window, then paste the AI's response back manually. That breaks citations, breaks formatting, and breaks the supervisor's track-changes workflow. Multilo's markdown mode is the first IDE that opens .docx as a first-class document, lets project-aware agents read and edit the whole file, and writes back without breaking the structure your reviewers expect.
+Word is the format most academic writing is shared in. Multilo opens a .docx as a document in its own right, lets project-aware agents read and edit the whole file, and saves it back with the citations, formatting and structure your reviewers expect. There's no copying paragraphs into a chat window and pasting the answer back by hand.
 
 ### Use it for
 
