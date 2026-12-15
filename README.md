@@ -2,9 +2,9 @@
 
 Multilo is a desktop workspace for research and writing. You write in your own Word, Markdown and LaTeX files, keep your papers in a library, and work with AI agents that read your project, find and check sources, cite as you write and edit your document in front of you.
 
-**[Download Multilo](https://www.multilo.com/download)** · [Documentation](https://docs.multilo.com/) · [Changelog](CHANGELOG.md) · [Forum](https://www.multilo.com/forum)
+**[Download Multilo](https://www.multilo.com/download)** · [Documentation](https://docs.multilo.com/) · [Changelog](CHANGELOG.md) · [Releases](https://github.com/multilo-hq/multilo/releases) · [Forum](https://www.multilo.com/forum)
 
-This repository is where Multilo's release notes are published and where you can report bugs and ask for features. The app's source code is not in this repository.
+This repository is where Multilo's release notes are published (in [CHANGELOG.md](CHANGELOG.md) and as a [release](https://github.com/multilo-hq/multilo/releases) for each version) and where you can report bugs and ask for features. The app's source code is not in this repository.
 
 ## Get started
 
