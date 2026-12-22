@@ -2,6 +2,37 @@
 
 What changed in each Multilo release, newest first. The same notes, with pictures, are at [multilo.com/changelog](https://www.multilo.com/changelog), which also has an [RSS feed](https://www.multilo.com/changelog/rss.xml).
 
+## 2026-12-22
+
+**Claude Opus 5.6, Sonnet 5.6 and Gemini Helium**
+
+Four new models are now available in Multilo. The models included with Pro have also changed. To pick a model, open the model menu under the chat box and choose **Advanced**.
+
+### Claude Opus 5.6
+
+Anthropic's newest Opus model, for long-running work across many steps and files. It replaces Claude Opus 5.5 in the model menu and uses the same credits. Included with **Pro+**, Max, Ultra, Business and Enterprise.
+
+### Claude Sonnet 5.6
+
+Anthropic's newest Sonnet model, balancing speed and quality for everyday work. It replaces Claude Sonnet 5.5 and uses the same credits. Included with **Pro+**, Max, Ultra, Business and Enterprise.
+
+### Gemini Helium
+
+A new Google model for everyday tasks and large amounts of work. Included with **Pro+**, Max, Ultra, Business and Enterprise.
+
+### Gemini 3.5 Flash-Lite
+
+A fast, low-cost Google model for quick questions and reading documents. Included with **Pro**, Pro+, Max, Ultra, Business and Enterprise.
+
+### Changes
+
+- **Pro now includes three fast models:** GPT-6 Luna, Claude Haiku 5.5 and Gemini 3.5 Flash-Lite. They use far fewer credits, so a month's credits go further. The price and the monthly credits are the same.
+- **Larger models are part of Pro+ and higher plans.** Since 20 December, that includes the Claude Sonnet models, GPT-6.2 Sol, GPT-6.1 Terra, Gemini 4 Hydrogen and Gemini 3.8 Flash.
+- **The Deep and Max levels now run on GPT-6 Luna** and use far fewer credits. To use a larger model, pick it under **Advanced**.
+- **Older versions left the model menu:** Claude Opus 5.5, Claude Sonnet 5.5 and Gemini 3.6 Flash. If your plan includes them, chats already using them keep working.
+
+[Read on multilo.com](https://www.multilo.com/changelog/claude-opus-5-6-sonnet-5-6-gemini-helium)
+
 ## 2026-12-13
 
 **GPT-6.3 Astra and Gemini 4 Neon**
