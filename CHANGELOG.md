@@ -2,6 +2,27 @@
 
 What changed in each Multilo release, newest first. The same notes, with pictures, are at [multilo.com/changelog](https://www.multilo.com/changelog), which also has an [RSS feed](https://www.multilo.com/changelog/rss.xml).
 
+## 2026-12-24
+
+**Kimi K3.1 Pro**
+
+Kimi K3.1 Pro is now available in Multilo. To use it, open the model menu under the chat box, choose **Advanced** and pick **Kimi K3.1 Pro**. It works in the current version of the app.
+
+### What it's for
+
+Kimi K3.1 Pro is an open model from Moonshot AI. It suits long documents, coding and research tasks with many steps.
+
+- **Pictures:** it can read images you attach and images in your project, as well as text.
+- **Thinking levels:** choose **Low** for quick answers, **High** for most work or **Max** for the hardest problems. High is the default.
+
+Included with **Pro+**, Max and Ultra.
+
+### Where it runs
+
+Kimi K3.1 Pro runs on servers in the United States, hosted by Fireworks AI. Your prompt and the context it needs are sent there only when you use a Kimi model. The [Privacy Policy](https://www.multilo.com/privacy) lists every AI provider and what it receives.
+
+[Read on multilo.com](https://www.multilo.com/changelog/kimi-k3-1-pro)
+
 ## 2026-12-22
 
 **Claude Opus 5.6, Sonnet 5.6 and Gemini Helium**
