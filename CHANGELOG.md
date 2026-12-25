@@ -2,6 +2,27 @@
 
 What changed in each Multilo release, newest first. The same notes, with pictures, are at [multilo.com/changelog](https://www.multilo.com/changelog), which also has an [RSS feed](https://www.multilo.com/changelog/rss.xml).
 
+## 2026-12-25
+
+**GLM 5.3 Flash**
+
+GLM 5.3 Flash is now available in Multilo. To use it, open the model menu under the chat box, choose **Advanced** and pick **GLM 5.3 Flash**. It works in the current version of the app.
+
+### What it's for
+
+GLM 5.3 Flash is an open model from Z.ai. It suits long documents, checking numbers and everyday research, and uses far fewer credits than Kimi K3.1 Pro for the same amount of text.
+
+- **Images:** it can read images you attach and images in your project, as well as text.
+- **Thinking levels:** choose **Low** for quick answers, **High** for most work or **Max** for the hardest problems. High is the default.
+
+Included with **Pro+**, Max and Ultra.
+
+### Where it runs
+
+GLM 5.3 Flash runs on servers in the United States, hosted by Fireworks AI. Your prompt and the context it needs are sent there only when you use a model hosted by Fireworks AI. The [Privacy Policy](https://www.multilo.com/privacy) lists every AI provider and what it receives.
+
+[Read on multilo.com](https://www.multilo.com/changelog/glm-5-3-flash)
+
 ## 2026-12-24
 
 **Kimi K3.1 Pro**
