@@ -2,6 +2,67 @@
 
 What changed in each Multilo release, newest first. The same notes, with pictures, are at [multilo.com/changelog](https://www.multilo.com/changelog), which also has an [RSS feed](https://www.multilo.com/changelog/rss.xml).
 
+## 2.0.200–2.0.205 (2026-12-26)
+
+**Project panel, better memory, your writing style**
+
+Each chat now has a **Project panel** for its instructions, connectors, files and memory, and Multilo can learn how you write. After you update, an untitled document you closed or saved in the last 30 days may reappear once. If so, just close it.
+
+### Everything about a project in one panel
+
+Once a chat has started, click the **Project panel** button at its top right:
+
+- **Instructions:** what Multilo should always know, **For this project** or **For all projects**.
+- **Connectors:** the apps you've connected.
+- **Outputs:** files this chat made or changed, except code.
+- **Memory:** what Multilo remembers about the project and about you. `/memory` opens it too.
+
+### Memory you can see and edit
+
+- **Memory updated** appears in the chat when something is saved. Open it to edit or delete the note.
+- **What you ask Multilo to remember** reaches your next chat and is saved in the right project.
+- **Settings → Personalization** has the memory switches, **Manage memory** and **Delete all memory**.
+
+### Writing that sounds like you
+
+In **Settings → Personalization**, click **Set up** beside **Your writing style**. Multilo learns from documents you wrote and uses your style when it writes for you. Turn it off with **Reference my writing style**.
+
+### Chats that work together
+
+Chats in the same project can read and message each other. Ask one to check what another found, or to start a new chat and report back when it's done.
+
+### Improvements
+
+- **Sources** open in their own tab beside your writing.
+- **Paper search** can list a researcher's publications, search Europe PMC and find registered clinical trials.
+- **Links in Markdown files** are updated when you move or rename a file. Turn this off in **Settings → General → Files**.
+- **Copy link** in a Markdown page links to a heading or the exact words you selected.
+- **A usage ring** beside your account name shows how much of your plan's credits you've used.
+- **Scheduled tasks** can each have their own effort level and mode, and show **Waiting for you** when they need an answer.
+- **`/loop` on a timer** [stops itself](https://docs.multilo.com/agents/loop) when there is nothing left to do.
+- **Send feedback** is in the chat's **⋯** menu, or type `/feedback`.
+- **Security:** a Word file made to freeze the app no longer can.
+
+### Fixes
+
+- Fixed Multilo running out of memory in long sessions with many helper agents or browser pages.
+- Fixed unsaved untitled documents not coming back after a restart.
+- Fixed messages sent while a chat was working disappearing from the chat.
+- Fixed Python failing on Windows PCs that had only the Microsoft Store placeholder.
+- Fixed a crash when the payment window closed.
+- Fixed dropdown lists that were hard to read in dark mode on Windows.
+
+### Changes
+
+- **Bypass permissions asks far less.** It now asks only before a command that plainly wipes a whole drive or your home folder, or when your own rule says to ask. Other deletes run without asking.
+- **Folder trust is asked once,** when you open an existing folder. In Bypass, the folder is trusted without asking until you quit.
+- **Instructions moved** from **Customize** to the Project panel, and **Settings → Memory** is now **Personalization**.
+- **A project's `.multilo` folder is hidden in Files.** Show it from **Settings → General → Files**.
+- **The author voice, research integrity and output style boxes are gone.** What you wrote for all projects is now at the end of your instructions for all projects.
+- **The browser extension is now called Multilo in Chrome,** under **Settings → Browser**.
+
+[Read on multilo.com](https://www.multilo.com/changelog/project-panel-memory-writing-style)
+
 ## 2026-12-25
 
 **GLM 5.3 Flash**
