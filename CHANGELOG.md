@@ -2,6 +2,18 @@
 
 What changed in each Multilo release, newest first. The same notes, with pictures, are at [multilo.com/changelog](https://www.multilo.com/changelog), which also has an [RSS feed](https://www.multilo.com/changelog/rss.xml).
 
+## 2026-12-27
+
+**Grok 4.7**
+
+Grok 4.7 is now available in Multilo on Pro+, Max and Ultra. Open the model menu under the chat box, choose **Advanced** and pick **Grok 4.7**.
+
+It suits long, multi-step work such as data analysis and checking a draft against its data. It can read images as well as text. Choose **Low**, **Medium**, **High** or **Extra high** thinking; Medium is the default. It uses many more credits than Luna or GLM 5.3 Flash, so pick it for harder tasks.
+
+Grok runs on servers in the United States. Your prompt and the context it needs are sent there when you use a Grok model.
+
+[Read on multilo.com](https://www.multilo.com/changelog/grok-4-7)
+
 ## 2.0.200–2.0.205 (2026-12-26)
 
 **Project panel, better memory, your writing style**
