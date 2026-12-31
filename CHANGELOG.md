@@ -2,6 +2,66 @@
 
 What changed in each Multilo release, newest first. The same notes, with pictures, are at [multilo.com/changelog](https://www.multilo.com/changelog), which also has an [RSS feed](https://www.multilo.com/changelog/rss.xml).
 
+## 2.0.206 (2026-12-31)
+
+**Side chat, Projects page, from draft to journal**
+
+Ask a quick question beside a running chat, see every project on one page, and get help from the first draft to the journal's decision. Multilo is also faster, most of all on slower computers.
+
+### Ask on the side
+
+A **Side chat** answers a quick question about a chat without interrupting it or adding to it. Open it with `/btw`, with ⌘; (Ctrl+; on Windows), from the **+** menu beside a document, or from text you select in a reply. It can read your files but never changes them.
+
+### All your projects on one page
+
+**Projects** shows every project as cards or a list, with a search box. Give a project a description, an emoji and a colour.
+
+### From draft to journal
+
+- `/submit` helps you choose a journal, collects its rules and prepares the files it asks for.
+- `/reviewer-response` now goes from the decision letter to a checked answer.
+- `/research-proposal` now checks your funder's rules first, when you name one.
+- `/latex` turns Word and Markdown into LaTeX, explains errors and packs files for arXiv.
+- **Check references**, **Check a claim** and **Conference poster** are in a new chat under **Show more → More**.
+
+### Papers Multilo remembers
+
+Multilo records the papers it reads in your project, with their findings, exact quotes and page numbers, for later chats to use.
+
+### Improvements
+
+- **Speed:** very long documents respond faster, panels move more smoothly, and big folders no longer slow the window.
+- **Library indexing** is gentler. With 4 GB of memory, papers are indexed only when you add them, search or ask.
+- **Permission cards** say in plain words what a connector will do and where. Long commands and edits open in full, and hidden characters are shown.
+- **Analysis** can check whether a paper's numbers agree, work out a sample size, and work with interviews and survey answers.
+- **Word files:** compare two versions, or join chapters into one.
+- **New connectors:** IBISWorld, Midpage, Padlet, Lucid, n8n and Lyssna.
+- **Stop** before a reply begins puts your message back in the box, ready to change.
+- **Chats cut off by a crash or a restart** in the last day go on by themselves, and use credits as usual.
+- **Long pasted text** goes in as an attachment. Press ⇧⌘V (Ctrl+Shift+V) to paste the words themselves.
+- **Archived chats** are kept until you delete them, and search finds them.
+
+### Fixes
+
+- Fixed chats using more credits than needed after you closed and reopened Multilo.
+- Fixed very long PDFs and big pasted tables freezing the window.
+- Fixed exports that lost pictures or cut off wide tables.
+- Fixed unsent messages and unsaved notebook changes being lost.
+- Fixed Enter allowing an action when "No" was selected on a permission card.
+- Fixed wrong page numbers in PDFs that start with empty pages.
+- Fixed Multilo not opening on some Windows PCs where another program had changed folder permissions.
+
+### Changes
+
+- **A new chat shows only the message box.** **Show more** brings back Cite as you write, Find papers and More.
+- **Project, model and mode** are now in a row under the message box.
+- **The Worktree switch is now in the Local menu** under the message box. It gives a chat its own copy of a Git project.
+- **The Deep model level is now called Expert.** It works the same way.
+- **The small copy of the page** beside a document starts closed. Click the lines at the right edge to open it.
+- **Figures from your papers** are no longer collected in the background, and `/figures` is gone.
+
+[Read on multilo.com](https://www.multilo.com/changelog/side-chat-projects-page-draft-to-journal)
+
 ## 2026-12-27
 
 **Grok 4.7**
