@@ -2,6 +2,23 @@
 
 What changed in each Multilo release, newest first. The same notes, with pictures, are at [multilo.com/changelog](https://www.multilo.com/changelog), which also has an [RSS feed](https://www.multilo.com/changelog/rss.xml).
 
+## 2027-01-01
+
+**Flagship models are now on Max and Ultra**
+
+Our five largest models are now included with **Max** and **Ultra** only. They are no longer part of Pro+, Business or Enterprise. Large models use credits much faster, so this helps the credits on those plans last longer. Prices and monthly credits are the same.
+
+### Changes
+
+- **Now on Max and Ultra:** Claude Fable 5.2, Claude Opus 5.6, GPT-6.3 Astra, Gemini 4 Carbon and Gemini 4 Neon. Older versions of these models moved too.
+- **Still on Pro+:** every other model, including Claude Sonnet 5.6, GPT-6.2 Sol, GPT-6.1 Terra, Gemini 4 Hydrogen, Gemini Helium, Gemini 3.8 Flash, Kimi K3.1 Pro, GLM 5.3 Flash and Grok 4.7.
+- **Your chats carry on.** If a chat uses a model that is no longer in your plan, it continues with one that is, and Multilo tells you which.
+- **Free and Pro are unchanged.**
+
+To see the models in your plan, open the model menu under the chat box and choose **Advanced**.
+
+[Read on multilo.com](https://www.multilo.com/changelog/flagship-models-max-ultra)
+
 ## 2.0.206 (2026-12-31)
 
 **Side chat, Projects page, from draft to journal**
